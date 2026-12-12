@@ -19,5 +19,8 @@ e-commerce template. That workflow is being removed, not extended.
 
 ## Documentation
 
-- [docs/decisions.md](docs/decisions.md) - architecture and product decisions
+- [docs/audit.md](docs/audit.md) - what the imported baseline contains and why it is being replaced
+- [docs/architecture.md](docs/architecture.md) - target architecture, data model, API surface
+- [docs/roadmap.md](docs/roadmap.md) - phased plan with acceptance criteria
+- [docs/decisions.md](docs/decisions.md) - product and technical decisions, with open items
 - [docs/ai-development-log.md](docs/ai-development-log.md) - Code0 and other AI assistance, recorded honestly

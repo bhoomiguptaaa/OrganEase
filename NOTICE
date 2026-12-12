@@ -2,7 +2,7 @@ OrganEase - attribution notice
 ==============================
 
 OrganEase was started from an existing open-source repository, and this
-repository's first commit ("legacy baseline", tag `legacy-baseline`) contains
+repository's first commit ("legacy baseline", commit 569d6e9) contains
 that code, cleaned of secrets and unused assets, before any rewriting began.
 
 Source repository
@@ -19,7 +19,7 @@ Upstream project referenced by that code
   notice here if it requires one.
 
 Scope of changes
-  From the commit after `legacy-baseline` onward, the backend is being rebuilt
+  From the commit after the baseline import onward, the backend is being rebuilt
   (see docs/decisions.md and docs/ai-development-log.md). Remaining legacy code
   is replaced phase by phase. Anything still derived from the original code
   stays covered by the notices above.
