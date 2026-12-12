@@ -8,6 +8,7 @@ const morgan = require('morgan');
 const { rateLimit } = require('express-rate-limit');
 
 const { notFoundHandler, errorHandler } = require('./middleware/errorHandler');
+const { createAuthRouter } = require('./routes/auth.routes');
 
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const RATE_LIMIT_MAX = 300;
@@ -63,6 +64,8 @@ function createApp(config) {
       timestamp: new Date().toISOString(),
     });
   });
+
+  app.use('/api/auth', createAuthRouter(config));
 
   app.use(notFoundHandler);
   app.use(errorHandler);
