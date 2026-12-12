@@ -1,0 +1,25 @@
+OrganEase - attribution notice
+==============================
+
+OrganEase was started from an existing open-source repository, and this
+repository's first commit ("legacy baseline", tag `legacy-baseline`) contains
+that code, cleaned of secrets and unused assets, before any rewriting began.
+
+Source repository
+  https://github.com/Kartik-Katkar/OrganEase
+  Licence: MIT, "Copyright (c) 2023 Kartik Banshi Katkar"
+  The original LICENSE file is retained unchanged in this repository.
+
+Upstream project referenced by that code
+  The legacy server/package.json names an e-commerce project as its origin:
+  https://github.com/hasan-py/MERN_Stack_Project_Hayroo_Ecommerce
+  (author "Hasan"). The licence of that project has NOT yet been verified by
+  the maintainer of this repository.
+  TODO before making this repository public: check that licence and add its
+  notice here if it requires one.
+
+Scope of changes
+  From the commit after `legacy-baseline` onward, the backend is being rebuilt
+  (see docs/decisions.md and docs/ai-development-log.md). Remaining legacy code
+  is replaced phase by phase. Anything still derived from the original code
+  stays covered by the notices above.
