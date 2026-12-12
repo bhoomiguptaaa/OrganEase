@@ -1,6 +1,6 @@
 # Legacy baseline audit
 
-An audit of the code imported in the baseline commit (`569d6e9`, "Import cleaned
+An audit of the code imported in the baseline commit (`71a5ef0`, "Import cleaned
 legacy baseline"), read file by file on 2026-12-13. Nothing here is inherited by the
 new OrganEase design; the file exists to justify what gets deleted and to avoid
 re-introducing the same mistakes.
@@ -68,5 +68,5 @@ None of this is reused. The new OrganEase domain (users, donor registrations,
 assistance requests, resources) shares no model with products/orders/payments, and the
 auth weaknesses above are the reason for decisions 3 and 6 in
 [decisions.md](decisions.md). Deletion is scheduled per phase in [roadmap.md](roadmap.md)
-so the baseline stays recoverable (from commit `569d6e9` for now; the
+so the baseline stays recoverable (from commit `71a5ef0`; the
 `legacy-baseline` tag named in decisions.md #8 has not been created yet).

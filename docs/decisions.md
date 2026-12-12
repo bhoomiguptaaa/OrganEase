@@ -39,8 +39,9 @@ section records terminology only; it adds no new scope or decisions.
 ## Open items
 
 - The `legacy-baseline` tag required by decision 8 does **not** exist in this clone
-  (`git tag -l` is empty, HEAD is `569d6e9`). Either create the tag on `569d6e9` before
-  the legacy code is deleted, or record where the baseline is actually kept.
+  (`git tag -l` is empty; the baseline import is `71a5ef0`, Phase 0 docs are at `aabbf6d`).
+  Either create the tag on `71a5ef0` before the legacy code is deleted, or record where
+  the baseline is actually kept.
 - Verify the licence of the upstream e-commerce project (see NOTICE).
 - Review `Data Privacy.pdf` (excluded from this repo) and decide whether it is yours to publish.
 - Confirm the Braintree sandbox keys are revoked (owner action; not verified by the assistant).

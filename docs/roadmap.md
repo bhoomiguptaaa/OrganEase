@@ -10,7 +10,7 @@ Legacy code imported and cleaned of secrets, licence/attribution recorded, repo 
 without inherited history, decisions 1–9 agreed, this documentation set written.
 
 **Done when:** the baseline is recoverable (the `legacy-baseline` tag still has to be
-created on commit `569d6e9` — see open items in decisions.md), and NOTICE, decisions,
+created on commit `71a5ef0` — see open items in decisions.md), and NOTICE, decisions,
 architecture and roadmap are present.
 
 ## Phase 1 — Backend foundation
