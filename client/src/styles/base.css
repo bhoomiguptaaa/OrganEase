@@ -954,3 +954,124 @@ a:hover {
   color: var(--color-text);
   white-space: pre-wrap;
 }
+
+/* Admin ------------------------------------------------------------------ */
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.admin-tab {
+  padding: 0.55rem 0.9rem;
+  border: 1px solid transparent;
+  border-bottom: 2px solid transparent;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-tab:hover {
+  background: var(--color-surface-muted);
+  color: var(--color-navy);
+}
+
+.admin-tab[aria-selected="true"] {
+  background: var(--color-primary-wash);
+  border-bottom-color: var(--color-primary);
+  color: var(--color-primary-dark);
+}
+
+.admin-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.admin-filters .field {
+  min-width: 190px;
+}
+
+.admin-list {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.admin-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.admin-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.admin-meta {
+  font-size: 0.85rem;
+  color: var(--color-text-subtle);
+}
+
+.admin-note {
+  margin-top: var(--space-2);
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  white-space: pre-wrap;
+}
+
+.admin-success {
+  margin-bottom: var(--space-4);
+}
+
+.admin-withdrawn-note {
+  margin-top: var(--space-3);
+}
+
+.admin-form {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
+.admin-form summary {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  cursor: pointer;
+}
+
+.admin-inline-form {
+  margin-top: var(--space-3);
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.resource-form-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 720px) {
+  .resource-form-grid.two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}

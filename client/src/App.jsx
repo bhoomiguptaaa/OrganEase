@@ -2,6 +2,7 @@ import { Link, Route, Routes } from 'react-router-dom';
 
 import Layout from './components/layout/Layout';
 import { AdminRoute, ProtectedRoute } from './components/layout/Guards';
+import AdminDashboard from './pages/AdminDashboard';
 import Dashboard from './pages/Dashboard';
 import FAQ from './pages/FAQ';
 import Home from './pages/Home';
@@ -50,9 +51,7 @@ export default function App() {
           path="/admin"
           element={
             <AdminRoute>
-              <Placeholder title="Admin">
-                Administration tools will appear here in a later phase.
-              </Placeholder>
+              <AdminDashboard />
             </AdminRoute>
           }
         />
