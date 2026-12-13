@@ -2,9 +2,12 @@ import { Link, Route, Routes } from 'react-router-dom';
 
 import Layout from './components/layout/Layout';
 import { AdminRoute, ProtectedRoute } from './components/layout/Guards';
+import FAQ from './pages/FAQ';
 import Home from './pages/Home';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import ResourceDetail from './pages/ResourceDetail';
+import Resources from './pages/Resources';
 
 /** Temporary shell for sections that arrive in later phases. */
 function Placeholder({ title, children }) {
@@ -30,22 +33,9 @@ export default function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
 
-        <Route
-          path="/resources"
-          element={
-            <Placeholder title="Resources">
-              Published educational resources will appear here in a later phase.
-            </Placeholder>
-          }
-        />
-        <Route
-          path="/faq"
-          element={
-            <Placeholder title="FAQ">
-              Frequently asked questions will appear here in a later phase.
-            </Placeholder>
-          }
-        />
+        <Route path="/resources" element={<Resources />} />
+        <Route path="/resources/:slug" element={<ResourceDetail />} />
+        <Route path="/faq" element={<FAQ />} />
 
         <Route
           path="/dashboard"
