@@ -9,6 +9,10 @@ const { rateLimit } = require('express-rate-limit');
 
 const { notFoundHandler, errorHandler } = require('./middleware/errorHandler');
 const { createAuthRouter } = require('./routes/auth.routes');
+const {
+  createDonorRegistrationRouter,
+  createAdminDonorRegistrationRouter,
+} = require('./routes/donorRegistration.routes');
 
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const RATE_LIMIT_MAX = 300;
@@ -66,6 +70,11 @@ function createApp(config) {
   });
 
   app.use('/api/auth', createAuthRouter(config));
+  app.use('/api/donor-registrations', createDonorRegistrationRouter(config));
+  app.use(
+    '/api/admin/donor-registrations',
+    createAdminDonorRegistrationRouter(config)
+  );
 
   app.use(notFoundHandler);
   app.use(errorHandler);
