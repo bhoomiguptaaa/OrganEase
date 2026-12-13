@@ -2,6 +2,7 @@ import { Link, Route, Routes } from 'react-router-dom';
 
 import Layout from './components/layout/Layout';
 import { AdminRoute, ProtectedRoute } from './components/layout/Guards';
+import Dashboard from './pages/Dashboard';
 import FAQ from './pages/FAQ';
 import Home from './pages/Home';
 import Login from './pages/Login';
@@ -41,9 +42,7 @@ export default function App() {
           path="/dashboard"
           element={
             <ProtectedRoute>
-              <Placeholder title="Dashboard">
-                Your interest registration and assistance requests will appear here.
-              </Placeholder>
+              <Dashboard />
             </ProtectedRoute>
           }
         />
