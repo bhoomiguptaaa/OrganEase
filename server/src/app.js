@@ -17,6 +17,10 @@ const {
   createAssistanceRequestRouter,
   createAdminAssistanceRequestRouter,
 } = require('./routes/assistanceRequest.routes');
+const {
+  createResourceRouter,
+  createAdminResourceRouter,
+} = require('./routes/resource.routes');
 
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const RATE_LIMIT_MAX = 300;
@@ -85,6 +89,9 @@ function createApp(config) {
     '/api/admin/assistance-requests',
     createAdminAssistanceRequestRouter(config)
   );
+
+  app.use('/api/resources', createResourceRouter());
+  app.use('/api/admin/resources', createAdminResourceRouter(config));
 
   app.use(notFoundHandler);
   app.use(errorHandler);
