@@ -13,6 +13,10 @@ const {
   createDonorRegistrationRouter,
   createAdminDonorRegistrationRouter,
 } = require('./routes/donorRegistration.routes');
+const {
+  createAssistanceRequestRouter,
+  createAdminAssistanceRequestRouter,
+} = require('./routes/assistanceRequest.routes');
 
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const RATE_LIMIT_MAX = 300;
@@ -74,6 +78,12 @@ function createApp(config) {
   app.use(
     '/api/admin/donor-registrations',
     createAdminDonorRegistrationRouter(config)
+  );
+
+  app.use('/api/assistance-requests', createAssistanceRequestRouter(config));
+  app.use(
+    '/api/admin/assistance-requests',
+    createAdminAssistanceRequestRouter(config)
   );
 
   app.use(notFoundHandler);
